@@ -4,7 +4,7 @@ const connection = require("../queues/connection");
 async function sendEmail(data) {
     await new Promise(resolve => setTimeout(resolve, 5000))
     // типа из data взяли email, text и отправили email
-    console.log("Типа отправил email")
+    console.log("Типа отправил email!")
 }
 
 
