@@ -28,7 +28,7 @@ jobs:
           node --check src/workers/email.worker.js
 
   deploy:
-    needs: ckeck
+    needs: check
     if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     steps:
