@@ -9,7 +9,7 @@ app.use("/admin/queues", bullBoard.getRouter())
 const users = [];
 
 app.get("/", (req, res) => {
-    res.json({ message: "Сервер воркает" });
+    res.json({ message: "Сервер воркает!" });
 })
 
 app.post("/register", async (req, res) => {
